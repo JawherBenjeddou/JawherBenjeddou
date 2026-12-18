@@ -8,23 +8,6 @@
 Just a guy who loves building cool stuff, breaking things, figuring out how they work, and turning random ideas into actual projects. Always learning, always experimenting.
 
 
-### 🛠️ Languages, Tools & Technologies
-
-#### 💻 Languages
-<div>
-  <img src="https://skillicons.dev/icons?i=cs,cpp,python,js,ts" />
-</div>
-
-#### 🎮 Game Development
-<div>
-  <img src="https://skillicons.dev/icons?i=unity,unreal" />
-</div>
-
-#### 🌐 Backend & Networking
-<div>
-  <img src="https://skillicons.dev/icons?i=firebase,nodejs,dotnet" />
-</div>
-
 #### 🔧 Tools & Platforms
 <div>
   <img src="https://skillicons.dev/icons?i=git,github,vscode,rider,visualstudio,postman,docker" />
@@ -32,7 +15,7 @@ Just a guy who loves building cool stuff, breaking things, figuring out how they
 
 #### 📱 Other Technologies
 <div>
-  <img src="https://skillicons.dev/icons?i=androidstudio,apple,blender,figma" />
+  <img src="https://skillicons.dev/icons?i=androidstudio,apple,figma,windows" />
 </div>
 
 
