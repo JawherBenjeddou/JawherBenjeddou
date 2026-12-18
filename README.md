@@ -11,6 +11,7 @@ Just a guy who loves building cool stuff, breaking things, figuring out how they
 
 - I've worked on 70+ projects across different fields.
 - Top Rated on Upwork with a 100% Job Success Score.
+- Toptal-certified software engineer.
 - Built and published products on Google Play and the App Store.
 - I enjoy learning new technologies and figuring out how things work.
 - I've probably used more technologies than I can remember...
