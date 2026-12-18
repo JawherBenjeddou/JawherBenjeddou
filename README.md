@@ -1,6 +1,6 @@
 
 <div id="header" align="center">
-    <img src="https://media.giphy.com/media/ASd0Ukj0y3qMM/giphy.gif" width="300px"/>
+    <img src="https://www.twilio.com/content/dam/twilio-com/global/en/blog/importer-images/h-l/introducing-net-engineer-amanda-lange/donny1.gif" width="300px"/>
 </div>
 
 ## 👨‍💻 Jawher Benjeddou (Joe)
